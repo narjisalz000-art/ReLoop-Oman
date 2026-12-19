@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F4F9F6">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- Organization Name in Header -->
+        <TextView
+            android:id="@+id/tvAdminHeader"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="ReLoop Oman - Admin Panel"
+            android:background="#1B4332"
+            android:textColor="#FFFFFF"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:padding="14dp"
+            android:layout_marginBottom="16dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Manage Recyclable Materials"
+            android:textColor="#1B4332"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="14dp" />
+
+        <!-- Material ID -->
+        <EditText
+            android:id="@+id/etMaterialId"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:hint="Material ID (e.g. MAT01)"
+            android:inputType="textCapCharacters"
+            android:enabled="false"
+            android:background="@android:drawable/edit_text"
+            android:padding="12dp"
+            android:layout_marginBottom="12dp" />
+
+        <!-- Category Spinner -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Select Material Category:"
+            android:textColor="#1B4332"
+            android:textStyle="bold"
+            android:layout_marginBottom="4dp" />
+
+        <Spinner
+            android:id="@+id/spinnerAdminCategory"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:background="@android:drawable/btn_dropdown"
+            android:layout_marginBottom="12dp" />
+
+        <!-- Rate per Kg (OMR) -->
+        <EditText
+            android:id="@+id/etMaterialRate"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:hint="Reward Rate per Kg (OMR)"
+            android:inputType="numberDecimal"
+            android:enabled="false"
+            android:background="@android:drawable/edit_text"
+            android:padding="12dp"
+            android:layout_marginBottom="20dp" />
+
+        <!-- Action Buttons Row 1: INSERT & UPDATE -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="10dp">
+
+            <Button
+                android:id="@+id/btnInsert"
+                android:layout_width="0dp"
+                android:layout_height="50dp"
+                android:layout_weight="1"
+                android:text="INSERT"
+                android:backgroundTint="#1B4332"
+                android:textColor="#FFFFFF"
+                android:textStyle="bold"
+                android:layout_marginEnd="6dp" />
+
+            <Button
+                android:id="@+id/btnUpdate"
+                android:layout_width="0dp"
+                android:layout_height="50dp"
+                android:layout_weight="1"
+                android:text="UPDATE"
+                android:backgroundTint="#2D6A4F"
+                android:textColor="#FFFFFF"
+                android:textStyle="bold"
+                android:layout_marginStart="6dp" />
+        </LinearLayout>
+
+        <!-- Action Buttons Row 2: DELETE & RESET -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="10dp">
+
+            <Button
+                android:id="@+id/btnDelete"
+                android:layout_width="0dp"
+                android:layout_height="50dp"
+                android:layout_weight="1"
+                android:text="DELETE"
+                android:backgroundTint="#B00020"
+                android:textColor="#FFFFFF"
+                android:textStyle="bold"
+                android:layout_marginEnd="6dp" />
+
+            <Button
+                android:id="@+id/btnReset"
+                android:layout_width="0dp"
+                android:layout_height="50dp"
+                android:layout_weight="1"
+                android:text="RESET"
+                android:backgroundTint="#52796F"
+                android:textColor="#FFFFFF"
+                android:textStyle="bold"
+                android:layout_marginStart="6dp" />
+        </LinearLayout>
+
+        <!-- REPORT VIEW Button -->
+        <Button
+            android:id="@+id/btnReportView"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:text="REPORT VIEW"
+            android:backgroundTint="#40916C"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Report Output Display -->
+        <TextView
+            android:id="@+id/tvAdminReportOutput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#FFFFFF"
+            android:padding="14dp"
+            android:text="Click REPORT VIEW to load stored materials..."
+            android:textColor="#1B4332"
+            android:textSize="14sp" />
+
+    </LinearLayout>
+</ScrollView>

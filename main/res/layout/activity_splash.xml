@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#1B4332"
+    android:gravity="center"
+    android:padding="24dp">
+
+    <!-- Organization Name in Header as required -->
+    <TextView
+        android:id="@+id/tvCompanyHeader"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="ReLoop Oman"
+        android:textColor="#FFFFFF"
+        android:textSize="32sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="16dp" />
+
+    <!-- App Logo Icon -->
+    <ImageView
+        android:id="@+id/imgSplashLogo"
+        android:layout_width="140dp"
+        android:layout_height="140dp"
+        android:src="@android:drawable/ic_menu_rotate"
+
+        android:contentDescription="ReLoop Oman Logo"
+        android:layout_marginBottom="20dp" />
+
+    <!-- App Subtitle -->
+    <TextView
+        android:id="@+id/tvSplashSubtitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Smart WasteWise Recycling System"
+        android:textColor="#D8F3DC"
+        android:textSize="18sp"
+        android:textStyle="italic"
+        android:gravity="center"
+        android:layout_marginBottom="30dp" />
+
+    <!-- Loading Indicator -->
+    <ProgressBar
+        android:id="@+id/progressBarSplash"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:indeterminateTint="#95D5B2" />
+
+</LinearLayout>
