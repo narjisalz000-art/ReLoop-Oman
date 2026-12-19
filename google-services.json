@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "12548653292",
+    "project_id": "reloopoman-1fed2",
+    "storage_bucket": "reloopoman-1fed2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:12548653292:android:a2183c07f4d57bff2b25c9",
+        "android_client_info": {
+          "package_name": "com.example.reloopoman"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBnwk-socZ3R9qy9KgynALA5WWm6ScDhro"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
